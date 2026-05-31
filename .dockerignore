@@ -1,0 +1,23 @@
+# Ignore local dependencies and builds
+node_modules
+npm-debug.log
+.next
+out
+build
+coverage
+
+# Ignore git history
+.git
+.gitignore
+
+# Ignore docker-related files
+Dockerfile
+.dockerignore
+
+# Ignore local environment variables (pass these at runtime instead)
+.env
+.env*.local
+
+# Ignore markdown and OS files
+README.md
+.DS_Store
